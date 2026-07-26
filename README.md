@@ -135,6 +135,10 @@ Through this project, I enhanced my understanding of:
 
 ---
 
+📸 Dashboard Preview
+
+ Dashboard Screenshot Here:-  https://github.com/samarth07gagade-oss/Amazon-Sales-Analysis-Power-BI-Excel-/edit/main/README.md
+
 ## 🌟 Project Highlights
 
 ✅ Interactive Dashboard
@@ -272,7 +276,7 @@ If you have any feedback, suggestions, or collaboration opportunities, feel free
 
 - 💻 GitHub: https://github.com/samarth07gagade
 - 💼 LinkedIn: https://www.linkedin.com/in/samarth07gagade
-- 📧 Email: samarth07gagade
+- 📧 Email: samarth07gagade@gmail.com
 
 ⭐ If you found this project helpful, consider giving it a star!
 
